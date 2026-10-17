@@ -378,12 +378,11 @@ O material gerado foi revisado e redirecionado em vários pontos: a primeira ver
 | **Estratégia** | `Pesquisa sobre técnicas de simulação de horário (resultado automatizado do Google), pesquisa sobre diferentes formatos da função 'expect' (como incluir múltiplos resultados, por meio do 'or'), pesquisa sobre os escopos na função 'login_as'` |
 
 ### Lucas Adeodato de Oliveira ([@HimeakLucas](https://github.com/HimeakLucas))
-
 | | |
 |---|---|
-| **Ferramenta** | `⟨A PREENCHER⟩` |
-| **Onde foi usada** | `⟨A PREENCHER⟩` |
-| **Estratégia** | `⟨A PREENCHER⟩` |
+| **Ferramenta** | ChatGPT |
+| **Onde foi usada** | Revisões pontuais, identificação de erros na execução dos testes, análise de divergências entre branches e auxilio na revisão de Pull Requests. |
+| **Estratégia** | Antes dos merges, o agente simulou a integração das branches e executou `cucumber --dry-run` para identificar steps duplicados, steps sem definição e divergências entre models. Os problemas encontrados foram comunicados aos colegas durante as revisões dos PRs. |
 
 ### Arthur Fernandes Vargas
 
