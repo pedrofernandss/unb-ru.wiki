@@ -373,9 +373,9 @@ O material gerado foi revisado e redirecionado em vários pontos: a primeira ver
 
 | | |
 |---|---|
-| **Ferramenta** | `⟨A PREENCHER⟩` |
-| **Onde foi usada** | `⟨A PREENCHER⟩` |
-| **Estratégia** | `⟨A PREENCHER⟩` |
+| **Ferramenta** | `Gemini` |
+| **Onde foi usada** | `Arquivos de step_definitions` |
+| **Estratégia** | `Pesquisa sobre técnicas de simulação de horário (resultado automatizado do Google), pesquisa sobre diferentes formatos da função 'expect' (como incluir múltiplos resultados, por meio do 'or'), pesquisa sobre os escopos na função 'login_as'` |
 
 ### Lucas Adeodato de Oliveira ([@HimeakLucas](https://github.com/HimeakLucas))
 
