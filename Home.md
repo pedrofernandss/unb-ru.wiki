@@ -4,7 +4,7 @@ Engenharia de Software, UnB, 2026.2. Fork: [pedrofernandss/unb-ru](https://githu
 
 | Integrante | Matrícula | GitHub |
 |---|---|---|
-| Arthur Fernandes Vargas | 231013171 | `⟨A PREENCHER⟩` |
+| Arthur Fernandes Vargas | 231013171 | [@aarthurv77](https://github.com/aarthurv77) |
 | Davi Dias da Silva Cruz | 180063251 | [@DaviDias21](https://github.com/DaviDias21) |
 | Hendrick Henrique Moreno Quevedo | 231025510 | [@Hendrickhmq](https://github.com/Hendrickhmq) |
 | Lucas Adeodato de Oliveira | 231013645 | [@HimeakLucas](https://github.com/HimeakLucas) |
@@ -76,7 +76,7 @@ Pontos em escala Fibonacci, medindo complexidade relativa.
 
 | Integrante | Ferramenta | Uso e estratégia |
 |---|---|---|
-| Arthur | `⟨A PREENCHER⟩` | `⟨A PREENCHER⟩` |
+| Arthur | Claude (Claude Code) | Spike das views (ponto extra da Etapa 2): comparação das telas do Figma com os steps e redação da seção em LaTeX. |
 | Davi | Gemini | Pesquisa sobre simulação de horário, formatos do `expect` (múltiplos resultados com `or`) e escopos do `login_as`, nos step definitions. |
 | Hendrick | Claude (Claude Code) | Cenários e steps das histórias #2, #5, #11 e #15 e redação da wiki. Rótulos tirados do Figma, steps existentes reaproveitados, `cucumber --dry-run` e RuboCop a cada alteração. |
 | Lucas | Claude (Claude Code) | Revisões pontuais, identificação de erros nos testes, análise de divergências entre branches e apoio na revisão de PRs. Antes dos merges, simulou a integração das branches com `cucumber --dry-run` para achar steps duplicados, steps sem definição e divergências entre models. |
