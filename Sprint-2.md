@@ -29,11 +29,45 @@ Pontos em escala Fibonacci, medindo complexidade relativa.
 
 ## Funcionalidades implementadas
 
+Cada perfil entra pela mesma tela de login (`/login`) e é levado à sua área. As regras abaixo são as que o código aplica; quando mudaram em relação à Sprint 1, a mudança está anotada.
+
 ### Estudante
+
+| # | Tela | Regras | Testes |
+|---|---|---|---|
+| 1 | `/signup` | Nome, matrícula (SIGAA ou SIAPE, só números), senha de 8 caracteres ou mais e confirmação. Matrícula repetida ou senhas diferentes impedem o cadastro. | `cadastro.feature`, `spec/models/user_spec.rb` |
+| 2 | `/recarga` | De 1 a 50 refeições, pagas por PIX ou cartão. O saldo só muda quando o pagamento é confirmado, e confirmar duas vezes a mesma recarga não credita de novo. | `recarga.feature`, `spec/requests/recargas_spec.rb` |
+| 3 | `/extrato` | Totais do mês (gasto, refeições e recarga) e tabela de lançamentos, com comprovante de cada um. Sem histórico, mostra tudo zerado. | `extrato.feature` |
+| 10 (em revisão) | `/home` | Mostra o cardápio da refeição em serviço no horário atual, com as opções padrão, ovolactovegetariana e vegetariana estrita. Fora dos turnos, avisa que não há cardápio. | `cardapio_atual.feature`, `spec/requests/cardapio_atual_spec.rb` |
+| 11 | `/extrato/exportar` | Exporta em PDF o período filtrado no extrato. Período sem lançamentos não gera arquivo. | `exportacao_pdf.feature`, `spec/requests/exportacao_pdf_spec.rb` |
+| 13 | `/fastpass-home` | Inscrição gratuita em um único time-frame por turno no dia. Para trocar, é preciso cancelar a inscrição atual. | `fastpass.feature` |
+| 14 | `/fastpass-home` | O resultado do sorteio aparece 1 hora antes do início do turno. Antes disso, o estudante vê que o sorteio ainda está sendo processado. A partir desse horário, o turno não aceita novas inscrições. | `notificacao_fastpass.feature` |
 
 ### Funcionário
 
+| # | Tela | Regras | Testes |
+|---|---|---|---|
+| 4 | `/login` | Login por matrícula (SIAPE) e senha. A mensagem de erro não diz qual dos dois está errado. | `login.feature`, `spec/requests/autenticacao_spec.rb` |
+| 5 | `/configuracao-de-ponto` | Depois do login, o funcionário escolhe restaurante e catraca. Catraca offline é recusada com aviso. Se a catraca sair do ar, o vínculo cai e ele volta para esta tela. | `ponto_de_acesso.feature`, `spec/requests/pontos_de_acesso_spec.rb` |
+| 6 | `/terminal-de-validacao` | Lê o QR Code ou a matrícula, confere turno e saldo e debita a tarifa do turno. Sem saldo, fora do turno ou com catraca offline, bloqueia sem debitar. Toda leitura, liberada ou bloqueada, vai para o histórico com o motivo. | `validacao_saldo.feature`, `spec/requests/validacao_spec.rb` |
+| 7 (em revisão) | `/historico-local` | Lista só os acessos da catraca em operação, com data e hora, matrícula, modo, tarifa, status e motivo. | `historico_catraca.feature`, `spec/requests/historico_local_spec.rb` |
+| 15 | `/terminal-de-validacao` (modo FastPass) | Libera só dentro do time-frame sorteado, no restaurante e no turno da inscrição, e com saldo. Início e fim da janela contam. Fora disso, bloqueia sem debitar. | `validacao_fastpass.feature`, `spec/requests/fastpass_spec.rb` |
+
 ### Administrador
+
+| # | Tela | Regras | Testes |
+|---|---|---|---|
+| 8 | `/admin/restaurantes` | Nome do restaurante único. A catraca é identificada por número (ex.: "Catraca 04"), único no restaurante, e o piso vai de 1 até o número de pisos. O número e o piso da catraca podem ser editados. Restaurante com catracas não pode ser removido, e catraca que já registrou acessos também não: para tirá-la de operação, o administrador a coloca offline. As remoções pedem confirmação. | `restaurantes_catracas.feature`, `spec/requests/admin_restaurantes_spec.rb` |
+| 9 | `/admin/relatorio` | Filtros por restaurante, catraca e período, com totais consolidados por restaurante e por catraca. O total de acessos inclui os bloqueados; refeições servidas e arrecadação contam só os liberados. A tela mostra 50 acessos por página. | `relatorio_global.feature`, `spec/requests/admin_relatorios_spec.rb` |
+| 12 | `/admin/relatorio/exportar` | Exporta o relatório em PDF com os filtros aplicados e todos os acessos do período, sem paginação. Período sem acessos não gera arquivo. | `relatorio_global.feature`, `spec/models/relatorio_global_spec.rb` |
+| 16 | `/admin/turnos` | Turnos sem sobreposição. A granularidade dos time-frames precisa dividir a duração do turno. | `turnos_timeframes.feature` |
+
+Mudanças em relação à Sprint 1:
+
+- #6 e #15: a tarifa deixou de ser fixa em R$ 4,50 e passou a ser a do turno da leitura.
+- #8: a catraca passou a ser identificada por número em vez de nome, e o administrador ganhou o controle de online e offline. Catraca com acessos registrados não pode ser removida, para não apagar o histórico usado no relatório.
+- #14: as inscrições do FastPass fecham quando o resultado sai, 1 hora antes do turno.
+- #16: a tela grava a tolerância do turno, mas a validação da catraca ainda não usa esse valor.
 
 ## Commits, branching e revisão
 
