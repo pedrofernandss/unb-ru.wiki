@@ -6,8 +6,8 @@
 
 | Papel | Responsável |
 |---|---|
-| Scrum Master | -- |
-| Product Owner | -- |
+| Scrum Master | Lucas Adeodato de Oliveira |
+| Product Owner | Davi Dias da Silva Cruz |
 
 ## Funcionalidades, responsáveis e pontos
 
@@ -44,11 +44,11 @@ Cada perfil entra pela mesma tela de login (`/login`) e é levado à sua área. 
 |---|---|---|---|
 | 1 | `/signup` | Nome, matrícula (SIGAA ou SIAPE, só números), senha de 8 caracteres ou mais e confirmação. Matrícula repetida ou senhas diferentes impedem o cadastro. | `cadastro.feature`, `spec/models/user_spec.rb` |
 | 2 | `/recarga` | De 1 a 50 refeições, pagas por PIX ou cartão. O saldo só muda quando o pagamento é confirmado, e confirmar duas vezes a mesma recarga não credita de novo. | `recarga.feature`, `spec/requests/recargas_spec.rb` |
-| 3 | `/extrato` | Totais do mês (gasto, refeições e recarga) e tabela de lançamentos, com comprovante de cada um. Sem histórico, mostra tudo zerado. | `extrato.feature` |
+| 3 | `/extrato` | Totais do mês (gasto, refeições e recarga) e tabela de lançamentos, com comprovante de cada um. Sem histórico, mostra tudo zerado. | `extrato.feature`, `spec/requests/extratos_spec.rb` |
 | 10 | `/home` | Mostra o cardápio da refeição em serviço no horário atual, com as opções padrão, ovolactovegetariana e vegetariana estrita. Fora dos turnos, avisa que não há cardápio. | `cardapio_atual.feature`, `spec/requests/cardapio_atual_spec.rb` |
 | 11 | `/extrato/exportar` | Exporta em PDF o período filtrado no extrato. Período sem lançamentos não gera arquivo. | `exportacao_pdf.feature`, `spec/requests/exportacao_pdf_spec.rb` |
-| 13 | `/fastpass-home` | Inscrição gratuita em um único time-frame por turno no dia. Para trocar, é preciso cancelar a inscrição atual. | `fastpass.feature` |
-| 14 | `/fastpass-home` | O resultado do sorteio aparece 1 hora antes do início do turno. Antes disso, o estudante vê que o sorteio ainda está sendo processado. A partir desse horário, o turno não aceita novas inscrições. | `notificacao_fastpass.feature` |
+| 13 | `/fastpass-home` | Inscrição gratuita em um único time-frame por turno no dia. Para trocar, é preciso cancelar a inscrição atual. | `fastpass.feature`, `spec/requests/inscricoes_fastpass_spec.rb` |
+| 14 | `/fastpass-home` | O resultado do sorteio aparece 1 hora antes do início do turno. Antes disso, o estudante vê que o sorteio ainda está sendo processado. A partir desse horário, o turno não aceita novas inscrições. | `notificacao_fastpass.feature`, `spec/requests/resultado_fastpass_spec.rb` |
 
 ### Funcionário
 
@@ -67,7 +67,7 @@ Cada perfil entra pela mesma tela de login (`/login`) e é levado à sua área. 
 | 8 | `/admin/restaurantes` | Nome do restaurante único. A catraca é identificada por número (ex.: "Catraca 04"), único no restaurante, e o piso vai de 1 até o número de pisos. O número e o piso da catraca podem ser editados. Restaurante com catracas não pode ser removido, e catraca que já registrou acessos também não: para tirá-la de operação, o administrador a coloca offline. As remoções pedem confirmação. | `restaurantes_catracas.feature`, `spec/requests/admin_restaurantes_spec.rb` |
 | 9 | `/admin/relatorio` | Filtros por restaurante, catraca e período, com totais consolidados por restaurante e por catraca. O total de acessos inclui os bloqueados; refeições servidas e arrecadação contam só os liberados. A tela mostra 50 acessos por página. | `relatorio_global.feature`, `spec/requests/admin_relatorios_spec.rb` |
 | 12 | `/admin/relatorio/exportar` | Exporta o relatório em PDF com os filtros aplicados e todos os acessos do período, sem paginação. Período sem acessos não gera arquivo. | `relatorio_global.feature`, `spec/models/relatorio_global_spec.rb` |
-| 16 | `/admin/turnos` | Turnos sem sobreposição. A granularidade dos time-frames precisa dividir a duração do turno. | `turnos_timeframes.feature` |
+| 16 | `/admin/turnos` | Turnos sem sobreposição. A granularidade dos time-frames precisa dividir a duração do turno. | `turnos_timeframes.feature`, `spec/models/tipo_refeicao_spec.rb` |
 
 Mudanças em relação à Sprint 1:
 
