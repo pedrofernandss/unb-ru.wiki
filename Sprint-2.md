@@ -69,8 +69,6 @@ Mudanças em relação à Sprint 1:
 - #14: as inscrições do FastPass fecham quando o resultado sai, 1 hora antes do turno.
 - #16: a tela grava a tolerância do turno, mas a validação da catraca ainda não usa esse valor.
 
-## Commits, branching e revisão
-
 ## Uso de IA
 
 | Integrante | Ferramenta | Uso e estratégia |
