@@ -86,4 +86,18 @@ Pontos em escala Fibonacci, medindo complexidade relativa.
 
 ## Sprint 2
 
-Em andamento.
+### Scrum Master e Product Owner
+
+### Funcionalidades, responsáveis e pontos
+
+### Funcionalidades implementadas
+
+#### Estudante
+
+#### Funcionário
+
+#### Administrador
+
+### Commits, branching e revisão
+
+### Uso de IA
