@@ -81,5 +81,5 @@ Mudanças em relação à Sprint 1:
 | Arthur | `A PREENCHER` | `A PREENCHER` |
 | Davi | `A PREENCHER` | `A PREENCHER` |
 | Hendrick | `A PREENCHER` | `A PREENCHER` |
-| Lucas | `A PREENCHER` | `A PREENCHER` |
+| Lucas | Claude (Claude Code) | Apoio na implementação das funcionalidades #8, #9 e #12, incluindo revisões pontuais, identificação e correção de erros e análise de divergências entre branches. Nas interfaces front-end, geração de grande parte das telas a partir dos designs disponibilizados no Figma, seguida de ajustes pontuais e revisão da implementação. |
 | Pedro | `A PREENCHER` | `A PREENCHER` |
