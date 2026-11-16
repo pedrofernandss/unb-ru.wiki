@@ -4,6 +4,11 @@
 
 ## Scrum Master e Product Owner
 
+| Papel | Responsável |
+|---|---|
+| Scrum Master | -- |
+| Product Owner | -- |
+
 ## Funcionalidades, responsáveis e pontos
 
 Pontos em escala Fibonacci, medindo complexidade relativa.
