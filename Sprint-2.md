@@ -21,10 +21,10 @@ Pontos em escala Fibonacci, medindo complexidade relativa.
 | 4 | Autenticação do Funcionário | @pedrofernandss | MVP | 3 |
 | 5 | Configuração de Ponto de Acesso | @Hendrickhmq | | 3 |
 | 6 | Validação de Entrada | @DaviDias21 | MVP | 5 |
-| 7 | Histórico Local da Catraca (em revisão) | @DaviDias21 | | 2 |
+| 7 | Histórico Local da Catraca | @DaviDias21 | | 2 |
 | 8 | Gestão de Restaurantes e Catracas | @HimeakLucas | MVP | 8 |
 | 9 | Relatório Global de Acessos | @HimeakLucas | | 8 |
-| 10 | Cardápio da Refeição Atual (em revisão) | @DaviDias21 | | 3 |
+| 10 | Cardápio da Refeição Atual | @DaviDias21 | | 3 |
 | 11 | Exportação em PDF do Histórico | @Hendrickhmq | | 3 |
 | 12 | Exportação em PDF do Relatório | @HimeakLucas | | 2 |
 | 13 | Inscrição Única no FastPass | @aarthurv77 | BONUS | 5 |
@@ -43,7 +43,7 @@ Cada perfil entra pela mesma tela de login (`/login`) e é levado à sua área. 
 | 1 | `/signup` | Nome, matrícula (SIGAA ou SIAPE, só números), senha de 8 caracteres ou mais e confirmação. Matrícula repetida ou senhas diferentes impedem o cadastro. | `cadastro.feature`, `spec/models/user_spec.rb` |
 | 2 | `/recarga` | De 1 a 50 refeições, pagas por PIX ou cartão. O saldo só muda quando o pagamento é confirmado, e confirmar duas vezes a mesma recarga não credita de novo. | `recarga.feature`, `spec/requests/recargas_spec.rb` |
 | 3 | `/extrato` | Totais do mês (gasto, refeições e recarga) e tabela de lançamentos, com comprovante de cada um. Sem histórico, mostra tudo zerado. | `extrato.feature` |
-| 10 (em revisão) | `/home` | Mostra o cardápio da refeição em serviço no horário atual, com as opções padrão, ovolactovegetariana e vegetariana estrita. Fora dos turnos, avisa que não há cardápio. | `cardapio_atual.feature`, `spec/requests/cardapio_atual_spec.rb` |
+| 10 | `/home` | Mostra o cardápio da refeição em serviço no horário atual, com as opções padrão, ovolactovegetariana e vegetariana estrita. Fora dos turnos, avisa que não há cardápio. | `cardapio_atual.feature`, `spec/requests/cardapio_atual_spec.rb` |
 | 11 | `/extrato/exportar` | Exporta em PDF o período filtrado no extrato. Período sem lançamentos não gera arquivo. | `exportacao_pdf.feature`, `spec/requests/exportacao_pdf_spec.rb` |
 | 13 | `/fastpass-home` | Inscrição gratuita em um único time-frame por turno no dia. Para trocar, é preciso cancelar a inscrição atual. | `fastpass.feature` |
 | 14 | `/fastpass-home` | O resultado do sorteio aparece 1 hora antes do início do turno. Antes disso, o estudante vê que o sorteio ainda está sendo processado. A partir desse horário, o turno não aceita novas inscrições. | `notificacao_fastpass.feature` |
@@ -55,7 +55,7 @@ Cada perfil entra pela mesma tela de login (`/login`) e é levado à sua área. 
 | 4 | `/login` | Login por matrícula (SIAPE) e senha. A mensagem de erro não diz qual dos dois está errado. | `login.feature`, `spec/requests/autenticacao_spec.rb` |
 | 5 | `/configuracao-de-ponto` | Depois do login, o funcionário escolhe restaurante e catraca. Catraca offline é recusada com aviso. Se a catraca sair do ar, o vínculo cai e ele volta para esta tela. | `ponto_de_acesso.feature`, `spec/requests/pontos_de_acesso_spec.rb` |
 | 6 | `/terminal-de-validacao` | Lê o QR Code ou a matrícula, confere turno e saldo e debita a tarifa do turno. Sem saldo, fora do turno ou com catraca offline, bloqueia sem debitar. Toda leitura, liberada ou bloqueada, vai para o histórico com o motivo. | `validacao_saldo.feature`, `spec/requests/validacao_spec.rb` |
-| 7 (em revisão) | `/historico-local` | Lista só os acessos da catraca em operação, com data e hora, matrícula, modo, tarifa, status e motivo. | `historico_catraca.feature`, `spec/requests/historico_local_spec.rb` |
+| 7 | `/historico-local` | Lista só os acessos da catraca em operação, com data e hora, matrícula, modo, tarifa, status e motivo. | `historico_catraca.feature`, `spec/requests/historico_local_spec.rb` |
 | 15 | `/terminal-de-validacao` (modo FastPass) | Libera só dentro do time-frame sorteado, no restaurante e no turno da inscrição, e com saldo. Início e fim da janela contam. Fora disso, bloqueia sem debitar. | `validacao_fastpass.feature`, `spec/requests/fastpass_spec.rb` |
 
 ### Administrador
