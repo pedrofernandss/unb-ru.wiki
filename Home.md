@@ -81,3 +81,7 @@ Pontos em escala Fibonacci, medindo complexidade relativa.
 | Hendrick | Claude (Claude Code) | Cenários e steps das histórias #2, #5, #11 e #15 e redação da wiki. Rótulos tirados do Figma, steps existentes reaproveitados, `cucumber --dry-run` e RuboCop a cada alteração. |
 | Lucas | Claude (Claude Code) | Revisões pontuais, identificação de erros nos testes, análise de divergências entre branches e apoio na revisão de PRs. Antes dos merges, simulou a integração das branches com `cucumber --dry-run` para achar steps duplicados, steps sem definição e divergências entre models. |
 | Pedro | `⟨A PREENCHER⟩` | `⟨A PREENCHER⟩` |
+
+## Sprint 2
+
+Em andamento.
