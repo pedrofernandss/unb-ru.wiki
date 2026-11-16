@@ -1,4 +1,4 @@
-# UnB RU: Grupo 09, Sprint 1
+# UnB RU: Grupo 09
 
 Engenharia de Software, UnB, 2026.2. Fork: [pedrofernandss/unb-ru](https://github.com/pedrofernandss/unb-ru)
 
@@ -10,14 +10,16 @@ Engenharia de Software, UnB, 2026.2. Fork: [pedrofernandss/unb-ru](https://githu
 | Lucas Adeodato de Oliveira | 231013645 | [@HimeakLucas](https://github.com/HimeakLucas) |
 | Pedro Fernandes de Oliveira | 231006177 | [@pedrofernandss](https://github.com/pedrofernandss) |
 
-## Scrum Master e Product Owner
+## Sprint 1
+
+### Scrum Master e Product Owner
 
 | Papel | Responsável |
 |---|---|
 | Scrum Master | Arthur Fernandes Vargas |
 | Product Owner | Pedro Fernandes de Oliveira |
 
-## Funcionalidades, responsáveis e pontos
+### Funcionalidades, responsáveis e pontos
 
 Pontos em escala Fibonacci, medindo complexidade relativa.
 
@@ -42,7 +44,7 @@ Pontos em escala Fibonacci, medindo complexidade relativa.
 
 **Velocity: 71 de 71 pontos.** As 16 histórias foram especificadas em BDD (15 features, 52 cenários, todas com caminho feliz e triste).
 
-## Regras de negócio
+### Regras de negócio
 
 **Estudante**
 - **#1 Cadastro:** nome, matrícula (SIGAA ou SIAPE), senha e confirmação; senhas diferentes impedem o cadastro.
@@ -66,13 +68,13 @@ Pontos em escala Fibonacci, medindo complexidade relativa.
 - **#12 PDF do relatório:** exporta com os filtros aplicados; período sem acessos não gera arquivo.
 - **#16 Turnos e time-frames:** turnos sem sobreposição; a granularidade precisa dividir a duração do turno.
 
-## Commits, branching e revisão
+### Commits, branching e revisão
 
 - **Commits:** Conventional Commits (`feat`, `fix`, `test`, `refactor`, `docs`, `chore`).
 - **Branching:** `main` ← `sprint-01` ← `feat/<escopo>` ou `fix/<escopo>`. No fim da sprint, release e PR de `sprint-01` para o repositório principal.
 - **Revisão:** todo PR vai para `sprint-01` e é aprovado por outro integrante antes do merge.
 
-## Uso de IA
+### Uso de IA
 
 | Integrante | Ferramenta | Uso e estratégia |
 |---|---|---|
