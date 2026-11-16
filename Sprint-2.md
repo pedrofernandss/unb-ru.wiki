@@ -32,6 +32,8 @@ Pontos em escala Fibonacci, medindo complexidade relativa.
 | 15 | Validação Rigorosa FastPass | @Hendrickhmq | BONUS | 5 |
 | 16 | Gestão de Turnos e Time-Frames | @aarthurv77 | BONUS | 8 |
 
+**Velocity: 71 de 71 pontos.** As 16 histórias foram implementadas e estão na `sprint-02`, com os 66 cenários do Cucumber passando. Correções de bugs, como a #39, não contam pontos.
+
 ## Funcionalidades implementadas
 
 Cada perfil entra pela mesma tela de login (`/login`) e é levado à sua área. As regras abaixo são as que o código aplica; quando mudaram em relação à Sprint 1, a mudança está anotada.
