@@ -1,3 +1,7 @@
+# Sprint 3
+
+[Voltar para a página inicial](Home)
+
 ## Scrum Master e Product Owner
 
 | Papel | Responsável |
@@ -13,7 +17,7 @@
 | **Maior Flog / ABC Score por método** | `136,8` (`RelatorioGlobalPdf#render`) | `14,4` (`InscricoesFastpassController#create` / `TurnosController#configurar_time_frames`) | `< 20` (e sem métodos próximos a 20) |
 | **Score Geral RubyCritic** | — | `80,68` | Sem métodos $\ge 20$ |
 | **Cobertura Global RSpec (`SimpleCov`)** | `91,87%` (196 exemplos) | `99,33%` (242 exemplos) | `> 90%` por arquivo |
-| **Menor cobertura entre Models/Controllers** | `0,0%` (`cartao.rb`, `turnos_controller.rb`, `users_controller.rb`) | `92,3%` (`admin/restaurantes_controller.rb`) | `> 90%` em todos |
+| **Menor cobertura entre Models/Controllers** | `0,0%` (`cartao.rb`, `turnos_controller.rb`, `users_controller.rb`, `paginas_controller.rb`) | `92,3%` (`admin/restaurantes_controller.rb`) | `> 90%` em todos |
 | **Cucumber (BDD)** | 66 cenários (66 passando) | 66 cenários (66 passando) | Nenhuma `.feature` alterada |
 | **Minitest / RuboCop** | 10 testes passando | 10 testes passando / 0 ofensas em 156 arquivos | Suíte íntegra |
 | **Documentação (`RDoc` em `app/`)** | `32,57%` (`89/268` métodos) | `100,0%` (`268/268` métodos) | Documentação completa com RDoc |
@@ -59,7 +63,7 @@ Após as refatorações, **todos os métodos da aplicação ficaram abaixo de 15
 
 ## 3. Cobertura de Testes Automatizados (`SimpleCov` > 90%)
 
-A gema `SimpleCov` foi configurada no topo de `spec/rails_helper.rb` com o perfil `rails`, adicionando o grupo `Services` e ignorando `app/jobs` e `app/mailers` (que contêm apenas as classes base padrão do Rails). No ambiente de CI (`CI=1`), a suíte está configurada com `minimum_coverage_by_file 90`, falhando automaticamente caso qualquer arquivo fique abaixo de 90%.
+A gema `SimpleCov` foi configurada no topo de `spec/rails_helper.rb` com o perfil `rails`, adicionando o grupo `Services` e ignorando `app/jobs` e `app/mailers` (que contêm apenas as classes base padrão do Rails). No CI, a suíte falha se algum arquivo ficar abaixo de 90%. A trava é `coverage(:line) { minimum 90, per: :file }` e só é ativada quando a variável `CI` existe, o que o GitHub Actions já faz. Para testar localmente, basta rodar `CI=1 bundle exec rspec`.
 
 A cobertura total de `app/` subiu de **91,87%** (196 exemplos) para **99,33%** (242 exemplos), com **100% dos models, controllers, services e helpers acima de 90%**.
 
@@ -118,7 +122,7 @@ A cobertura total de `app/` subiu de **91,87%** (196 exemplos) para **99,33%** (
 | :--- | :--- | :---: | :---: |
 | **Service** | `validacao_de_acesso.rb` | 98,5% (67/68) | 98,5% (67/68) |
 | **Service** | `catracas.rb` | 100,0% (11/11) | 100,0% (11/11) |
-| **Service** | `documento_pdf.rb` | *Novo módulo* | **100,0% (17/17)** |
+| **Service** | `documento_pdf.rb` | 100,0% (17/17) | 100,0% (17/17) |
 | **Service** | `extrato_pdf.rb` | 100,0% (35/35) | 100,0% (35/35) |
 | **Service** | `pagamentos.rb` | 100,0% (7/7) | 100,0% (7/7) |
 | **Service** | `regra_fastpass.rb` | 100,0% (28/28) | 100,0% (28/28) |
