@@ -175,7 +175,7 @@ Todos os **50 arquivos** de `app/` (controllers, models, helpers, services, job 
 | Integrante | Ferramenta | Uso e estratégia |
 |---|---|---|
 | Arthur | `A PREENCHER` | `A PREENCHER` |
-| Davi | Gemini (Google) | Geração das tabelas da Sprint 3 em Markdown |
+| Davi | Gemini (Google) | Geração das tabelas da Sprint 3 em Markdown, para inserção na Wiki. |
 | Hendrick | `A PREENCHER` | `A PREENCHER` |
 | Lucas | `A PREENCHER` | `A PREENCHER` |
 | Pedro | `A PREENCHER` | `A PREENCHER` |
