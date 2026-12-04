@@ -174,7 +174,7 @@ Todos os **50 arquivos** de `app/` (controllers, models, helpers, services, job 
 
 | Integrante | Ferramenta | Uso e estratégia |
 |---|---|---|
-| Arthur | `A PREENCHER` | `A PREENCHER` |
+| Arthur | Claude (Claude Code) | Usei como apoio na tarefa de cobertura: para entender a configuração do SimpleCov, identificar as linhas sem teste e sugerir specs com caminho feliz e triste. Revisei os specs, conferi a cobertura de cada arquivo e rodei as três suítes antes de cada commit. |
 | Davi | Gemini (Google) | Geração das tabelas da Sprint 3 em Markdown, para inserção na Wiki. |
 | Hendrick | `A PREENCHER` | `A PREENCHER` |
 | Lucas | Claude (Claude Code) | Apoio na documentação dos métodos dos arquivos de app/ com comentários RDoc, incluindo descrições, argumentos e retornos. Auxílio no diagnóstico de falhas em jobs e na atualização do Ruby e de dependências apontadas por ferramentas de análise de segurança. |

@@ -80,7 +80,7 @@ Mudanças em relação à Sprint 1:
 
 | Integrante | Ferramenta | Uso e estratégia |
 |---|---|---|
-| Arthur | `A PREENCHER` | `A PREENCHER` |
+| Arthur | Claude (Claude Code) | Usei como apoio na implementação das funcionalidades #13, #14 e #16: para tirar dúvidas de Rails, sugerir trechos de código e testes e ajudar nas correções pedidas nas revisões. Também usei para conferir conflitos entre branches antes dos merges. Revisei, ajustei e testei o código antes de cada commit. |
 | Davi | Gemini (Google) | Usado para auxiliar na implementação das funcionalidades #6, #7 e #10, principalmente na resolução de conflitos, na correção de bugs no código, na assimilação com as outras features e na integração com as interfaces front-end, além da realização de testes no servidor fora do horário de refeição.|
 | Hendrick | `A PREENCHER` | `A PREENCHER` |
 | Lucas | Claude (Claude Code) | Apoio na implementação das funcionalidades #8, #9 e #12, incluindo revisões pontuais, identificação e correção de erros e análise de divergências entre branches. Nas interfaces front-end, geração de grande parte das telas a partir dos designs disponibilizados no Figma, seguida de ajustes pontuais e revisão da implementação. |
