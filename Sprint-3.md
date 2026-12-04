@@ -177,5 +177,5 @@ Todos os **50 arquivos** de `app/` (controllers, models, helpers, services, job 
 | Arthur | `A PREENCHER` | `A PREENCHER` |
 | Davi | Gemini (Google) | Geração das tabelas da Sprint 3 em Markdown, para inserção na Wiki. |
 | Hendrick | `A PREENCHER` | `A PREENCHER` |
-| Lucas | Lucas | Claude (Claude Code) | Apoio na documentação dos métodos dos arquivos de app/ com comentários RDoc, incluindo descrições, argumentos e retornos. Auxílio no diagnóstico de falhas em jobs e na atualização do Ruby e de dependências apontadas por ferramentas de análise de segurança. |
+| Lucas | Claude (Claude Code) | Apoio na documentação dos métodos dos arquivos de app/ com comentários RDoc, incluindo descrições, argumentos e retornos. Auxílio no diagnóstico de falhas em jobs e na atualização do Ruby e de dependências apontadas por ferramentas de análise de segurança. |
 | Pedro | `A PREENCHER` | `A PREENCHER` |
